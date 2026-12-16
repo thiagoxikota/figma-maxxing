@@ -6,6 +6,7 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Fixed
 
+- `figma-bridge-doctor`: deep recovery and `figma-bridge-reset.sh` only kill a listener whose command line contains `figma-console-mcp`. They matched any process named `node` on 9223-9232, so they could kill an unrelated one such as a `node --inspect` debugger on port 9229. The consent question now shows each pid's full command line.
 - PRIVACY.md, SECURITY.md and llms.txt: name the one shipped script that reaches `api.figma.com` and the skill steps that call Figma, Apple and npm directly. PRIVACY.md also lists the comments file, the review package and the screenshots the skills save.
 
 ### Changed
