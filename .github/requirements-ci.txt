@@ -2,14 +2,14 @@
 # pyyaml runs the test suite; skills-ref (CLI: agentskills) validates every skill against the
 # agentskills.io spec and needs Python 3.11 or newer. Regenerate after a bump with:
 #   uv pip compile --universal --generate-hashes --python-version 3.10 --no-header --no-annotate in.txt
-# where in.txt holds: pyyaml==6.0.4 and skills-ref==0.1.1 ; python_version >= "3.11"
+# where in.txt holds: pyyaml==6.0.5 and skills-ref==0.1.1 ; python_version >= "3.11"
 click==8.5.1 ; python_full_version >= '3.11' \
     --hash=sha256:8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37 \
     --hash=sha256:9bbfada76703fd1d784b83eea012e3e8c6a001a876543ef104fa56aaaeb072b4
 python-dateutil==4.0.0 ; python_full_version >= '3.11' \
     --hash=sha256:a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c \
     --hash=sha256:d7295ff14fdc0f92f662100bfb6c551d160ca090f2939f1ec5b9794265c03f06
-pyyaml==6.0.4 \
+pyyaml==6.0.5 \
     --hash=sha256:070c22b6f490d6cc30912be9fb9ab1af9c752769b39b53616f6510c3f038ee6a \
     --hash=sha256:0a3a351f04dc124f9357512bdb80ac37cd1750cf1371da33e7cbb96d80ac865f \
     --hash=sha256:0db75f402e99c25239003a499c214a61947b4ef5312af34711d4c63e5c179318 \
